@@ -1,0 +1,1 @@
+from app.models.subscriber import Subscriber  # re-export for Alembic autogenerate
